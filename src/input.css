@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+@theme {
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#e8e8ed] text-[#1a1a1a];
+  }
+}
+
+@layer components {
+  .nav-item {
+    @apply flex items-center gap-3 p-3 text-[#666] rounded-[10px] no-underline transition-all duration-300 text-sm mb-1 cursor-pointer hover:bg-[#f9f9f9] hover:text-[#1a1a1a];
+  }
+
+  .nav-item i {
+    @apply w-5 text-center text-[16px];
+  }
+
+  .active {
+    @apply bg-linear-to-br from-[#ff6b35] to-[#ff8c5a] text-white font-medium;
+  }
+}
